@@ -1,0 +1,6 @@
+# Ignore common items
+venv/
+__pycache__/
+data/
+models/
+.env
